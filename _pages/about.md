@@ -25,7 +25,7 @@ I serve as a reviewer for *Nature Machine Intelligence*, *Nature Sensors*, ICLR,
 
 I am also the co-founder and president of the [China Artificial Intelligence Association (Cambridge)](https://www.cambridgesu.co.uk/organisation/26373/). We are dedicated to creating a platform for AI communication that integrates academia and industry, connecting universities in China and the UK to build a cross-national AI talent ecosystem. 
 
-My main work at present is developing a remote sensing foundation model called [TESSERA](https://geotessera.org/). We have recently released [TESSERA v2](https://arxiv.org/abs/2607.03949), together with its [code](https://github.com/ucam-eo/tessera) and [model weights](https://huggingface.co/geotessera). We have found some exciting results.
+My main work at present is developing a remote sensing foundation model called [TESSERA](https://geotessera.org/). Our [TESSERA v2](https://arxiv.org/abs/2607.03949) paper has been accepted by ICLR 2027, and its [code](https://github.com/ucam-eo/tessera) and [model weights](https://huggingface.co/geotessera) are publicly available.
 
 We would like to express our gratitude to [Isambard-AI](https://www.bristol.ac.uk/research/centres/bristol-supercomputing/), the UK's most powerful AI supercomputer, and [DAWN](https://www.hpc.cam.ac.uk/d-w-n), the fastest artificial intelligence supercomputer at Cambridge, for their generous support in this project. We also acknowledge the support from [NVIDIA](https://www.nvidia.com/en-us/), [AMD](https://www.amd.com/en.html), [Vultr](https://www.vultr.com/), [Microsoft AI For Good Lab](https://www.microsoft.com/en-us/research/group/ai-for-good-research-lab/), [dClimate](https://www.dclimate.net/), and [Amazon Web Services (AWS)](https://aws.amazon.com/). This work would not have been possible without their computational resources and technical assistance.
 
@@ -33,6 +33,7 @@ Outside of research, I am a big fan of FPS games. Over the years I have reached 
 
 
 # 🔥 News
+- *2026.12*:  🎉🎉 Our [TESSERA v2](https://arxiv.org/abs/2607.03949) paper, "Scaling Pixel-wise Earth Foundation Models", was accepted by ICLR 2027!
 - *2026.11*:  🎉🎉 TESSERA won the open source software project of the year at the 7th [OpenUK Awards](https://openuk.uk/awards/), held at the House of Commons in London! ([more](https://anil.recoil.org/notes/openuk-tessera-award))
 - *2026.11*:  🎉🎉 We released the preprint of [E²Forecast](https://arxiv.org/abs/2611.02211), "Forecasting Earth Surface Change in Embedding Space", together with its [code](https://github.com/ucam-eo/e2forecast).
 - *2026.09*:  🎉🎉 We released the preprint "[Annual Earth-observation embeddings encode wildfire disturbance and support simplified burned area mapping](https://arxiv.org/abs/2609.25731)".
@@ -64,14 +65,14 @@ Outside of research, I am a big fan of FPS games. Over the years I have reached 
 
 # 📝 Publications
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='images/teaser_figure_v2_paper.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/teaser_figure_v2_paper.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [TESSERA v2: Scaling Pixel-wise Earth Foundation Models](https://arxiv.org/abs/2607.03949)
 
 [[**Tessera**]](https://github.com/ucam-eo/tessera)![](https://img.shields.io/github/stars/ucam-eo/tessera?style=social)&nbsp;&nbsp;&nbsp;[[**GeoTessera**]](https://github.com/ucam-eo/geotessera)![](https://img.shields.io/github/stars/ucam-eo/geotessera?style=social)&nbsp;&nbsp;&nbsp;[[**Models**]](https://huggingface.co/geotessera)![HuggingFace](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-geotessera-yellow)&nbsp;&nbsp;&nbsp;![License](https://img.shields.io/badge/License-MIT-blue.svg)
 
-**Zhengpeng Feng**, Sadiq Jaffer, Ira Shokar, Jovana Knezevic, Mark Elvers, Clement Atzberger, Robin Young, Aneesh Naik, Niall Robinson, Andrew Blake, David Coomes, Anil Madhavapeddy, Srinivasan Keshav
+**Zhengpeng Feng**, Sadiq Jaffer, Ira Shokar, Jovana Knezevic, James Ball, Pedro Sousa, Mark Elvers, Madeline C. Lisaius, Clement Atzberger, Robin Young, Aneesh Naik, Niall Robinson, David Coomes, Anil Madhavapeddy, Srinivasan Keshav
 
 - The largest controlled scaling study for Earth observation to date: 395 pretraining runs on 1024 Nvidia H100 GPUs.
 - Pretraining loss barely predicts downstream performance, so selecting models by loss wastes compute.
@@ -222,11 +223,21 @@ Operational HPC lessons learnt training the Tessera geospatial foundation model 
 - *2019.09 - 2023.06*, B.Eng. in Spatial Informatics and Digitalized Technology, University of Electronic Science and Technology of China (UESTC).
 
 # 💬 Invited Talks
-- *2026.07*, TESSERA, AI for Good Global Summit, Geneva, Switzerland (oral presentation). | [\[link\]](https://aiforgood.itu.int/summit26/)
-- *2026.07*, TESSERA v2, Photogrammetry and Remote Sensing (PRS) Group, ETH Zurich.
-- *2025.12*, TESSERA: Precomputed Fair Global Pixel Embeddings for Earth Representation and Analysis, IEEE GRSS. | [\[link\]](https://www.grss-ieee.org/event/tessera-precomputed-fair-global-pixel-embeddings-for-earth-representation-and-analysis/) 
-- *2025.12*, TESSERA, RISE. | [\[video\]](https://www.youtube.com/watch?v=AQhzSBxvhVM)
-- *2025.10*, TESSERA, GEDI Group, University of Maryland. | [\[link\]](https://gedi.umd.edu/mission/mission-team/)
+- *2027.04 (upcoming)*, Invited talk and panel debate, 5th Workshop on Machine Learning for Remote Sensing, ICLR 2027, San Francisco, USA. Workshop theme: "From Papers to Products".
+- *2027.03 (upcoming)*, TESSERA, GDSL Brown Bag Seminar, Geographic Data Science Lab, University of Liverpool, UK (online).
+- *2026.10*, Letting AI See the Earth: Open Earth Foundation Models and Global Research Collaboration, 2026 Artificial Intelligence Open Computing Conference & FlagOS Technical Conference, Beijing, China (keynote, invited by BAAI).
+- *2026.10*, TESSERA: A Foundation Model for Label-Efficient and Multi-Modal EO at Scale, Open-Earth-Monitor Global Workshop 2026, Barcelona, Spain (keynote).
+- *2026.09*, TESSERA v2: Scaling Pixel-wise Earth Foundation Models, Wuhan University, Wuhan, China.
+- *2026.09*, TESSERA v2: Scaling Pixel-wise Earth Foundation Models, Beijing Academy of Artificial Intelligence (BAAI), Beijing, China.
+- *2026.07*, TESSERA, AI for Good Global Summit, workshop "GeoAI for our shared future", Geneva, Switzerland (oral presentation). | [\[link\]](https://aiforgood.itu.int/summit26/)
+- *2026.07*, TESSERA v2: Scaling Pixel-wise Earth Foundation Models, Photogrammetry and Remote Sensing (PRS) Group, ETH Zurich, Switzerland.
+- *2026.06*, TESSERA, Imago, London, UK.
+- *2026.01*, Tessera: A Temporal Foundation Model for Earth Observation, Satellite Image Deep Learning podcast (with Sadiq Jaffer).
+- *2025.12*, TESSERA: Precomputed FAIR Global Pixel Embeddings for Earth Representation and Analysis, IEEE GRSS Earth Science Informatics Technical Committee (webinar). | [\[link\]](https://www.grss-ieee.org/event/tessera-precomputed-fair-global-pixel-embeddings-for-earth-representation-and-analysis/)
+- *2025.12*, TESSERA, RISE Research Institutes of Sweden. | [\[video\]](https://www.youtube.com/watch?v=AQhzSBxvhVM)
+- *2025.10*, TESSERA, GEDI Group, University of Maryland, USA. | [\[link\]](https://gedi.umd.edu/mission/mission-team/)
+- *2025.05*, TESSERA, Department of Plant Sciences, University of Cambridge, UK.
+- *2025.04*, TESSERA, Cambridge Conservation Initiative (CCI), Cambridge, UK.
 - *2024.06*, An App for Tree Trunk Diameter Estimation from Coarse Optical Depth Maps. | [\[video\]](https://www.youtube.com/watch?v=ePLKoPkt_CA)
 
 # 💼 Internships
@@ -235,5 +246,10 @@ Operational HPC lessons learnt training the Tessera geospatial foundation model 
   - Architecture optimisation of TESSERA.
   - Large-scale alignment of Earth embeddings and text.
 
-# 💻 Supervisions
-- *2025, 2026*, [Part IB CST Artificial Intelligence](https://www.cl.cam.ac.uk/teaching/2425/ArtInt/), University of Cambridge.
+# 📚 Teaching
+- *2026.12*, Guest lecturer, Geospatial Representation Learning course and ILR Research Seminar, University of Bonn, Germany (online, open to the public): "TESSERA: Geospatial Foundation Models".
+- *2026.10*, Instructor, hands-on TESSERA workshop, Open-Earth-Monitor Global Workshop 2026, Barcelona, Spain.
+- *2026.06*, Instructor, hands-on TESSERA workshop, ML4EO 2026 (Machine Learning for Earth Observation), University of Exeter, UK. Invited to run it again in 2027.
+- *2026.01 - 2026.02*, Instructor (with Srinivasan Keshav), ITU AI for Good: introductory webinar on TESSERA and the online session "Hands-on TESSERA: Time-series embeddings for geospatial analysis".
+- *2025, 2026*, Supervisor, [Part IB CST Artificial Intelligence](https://www.cl.cam.ac.uk/teaching/2425/ArtInt/), Fitzwilliam College, University of Cambridge. Small-group supervisions for second-year undergraduates.
+- *2019 - 2023*, Guest lecturer, UESTC: a lecture for the department on designing clear and effective presentation slides.
